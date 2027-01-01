@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="350" viewBox="0 0 920 350"><defs><marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L7 4L0 8" stroke="#597587" fill="none"/></marker><marker id="tri" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M1 1L10 5L1 9Z" fill="white" stroke="#597587"/></marker></defs>
+<rect x="14" y="32" width="882" height="300" rx="1" fill="#f5f9fa" stroke="#597587" stroke-width="1.5"/>
+<path d="M14 32L32 14H914V314L896 332" fill="none" stroke="#597587" stroke-width="1.7"  stroke-dasharray="none"/>
+<path d="M896 32L914 14" fill="none" stroke="#597587" stroke-width="1.7"  stroke-dasharray="none"/>
+<text x="460" y="66" font-family="Arial, sans-serif" font-size="20" fill="#183551" text-anchor="middle" font-weight="700" text-decoration="none">«device» Local computer</text>
+<rect x="42" y="94" width="199" height="192" rx="1" fill="white" stroke="#597587" stroke-width="1.5"/>
+<text x="142" y="139" font-family="Arial, sans-serif" font-size="17" fill="#076b62" text-anchor="middle" font-weight="400" text-decoration="none">«terminal»</text>
+<text x="142" y="193" font-family="Arial, sans-serif" font-size="19" fill="#183551" text-anchor="middle" font-weight="700" text-decoration="none">UTF-8 console</text>
+<rect x="367" y="94" width="495" height="192" rx="1" fill="white" stroke="#597587" stroke-width="1.5"/>
+<text x="614" y="130" font-family="Arial, sans-serif" font-size="18" fill="#076b62" text-anchor="middle" font-weight="700" text-decoration="none">«execution environment» JVM 17+</text>
+<rect x="392" y="157" width="200" height="101" rx="1" fill="#e4f4ef" stroke="#597587" stroke-width="1.5"/>
+<text x="492" y="191" font-family="Arial, sans-serif" font-size="17" fill="#243e54" text-anchor="middle" font-weight="400" text-decoration="none">«artifact»</text>
+<text x="492" y="226" font-family="Arial, sans-serif" font-size="17" fill="#183551" text-anchor="middle" font-weight="700" text-decoration="none">todo.Main + classes</text>
+<rect x="664" y="157" width="174" height="101" rx="1" fill="#e4f4ef" stroke="#597587" stroke-width="1.5"/>
+<text x="751" y="191" font-family="Arial, sans-serif" font-size="17" fill="#243e54" text-anchor="middle" font-weight="400" text-decoration="none">«heap»</text>
+<text x="751" y="226" font-family="Arial, sans-serif" font-size="17" fill="#183551" text-anchor="middle" font-weight="700" text-decoration="none">3 maps</text>
+<path d="M241 210H392" fill="none" stroke="#597587" stroke-width="1.7"  stroke-dasharray="none"/>
+<text x="305" y="193" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="middle" font-weight="400" text-decoration="none">stdin / out</text>
+<path d="M592 210H664" fill="none" stroke="#597587" stroke-width="1.7" marker-end="url(#arr)" stroke-dasharray="none"/>
+</svg>

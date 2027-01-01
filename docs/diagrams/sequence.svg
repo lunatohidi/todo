@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="986" height="645" viewBox="0 0 986 645"><defs><marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L7 4L0 8" stroke="#597587" fill="none"/></marker><marker id="tri" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M1 1L10 5L1 9Z" fill="white" stroke="#597587"/></marker></defs>
+<rect x="9" y="10" width="176" height="49" rx="2" fill="#e4f4ef" stroke="#076b62" stroke-width="1.5"/>
+<text x="97" y="41" font-family="Arial, sans-serif" font-size="17" fill="#076b62" text-anchor="middle" font-weight="700" text-decoration="none">Menu</text>
+<path d="M97 59V625" fill="none" stroke="#597587" stroke-width="1.7"  stroke-dasharray="6 5"/>
+<rect x="207" y="10" width="176" height="49" rx="2" fill="#e4f4ef" stroke="#076b62" stroke-width="1.5"/>
+<text x="295" y="41" font-family="Arial, sans-serif" font-size="17" fill="#076b62" text-anchor="middle" font-weight="700" text-decoration="none">Tasks</text>
+<path d="M295 59V625" fill="none" stroke="#597587" stroke-width="1.7"  stroke-dasharray="6 5"/>
+<rect x="405" y="10" width="176" height="49" rx="2" fill="#e4f4ef" stroke="#076b62" stroke-width="1.5"/>
+<text x="493" y="41" font-family="Arial, sans-serif" font-size="17" fill="#076b62" text-anchor="middle" font-weight="700" text-decoration="none">Accounts</text>
+<path d="M493 59V625" fill="none" stroke="#597587" stroke-width="1.7"  stroke-dasharray="6 5"/>
+<rect x="603" y="10" width="176" height="49" rx="2" fill="#e4f4ef" stroke="#076b62" stroke-width="1.5"/>
+<text x="691" y="41" font-family="Arial, sans-serif" font-size="17" fill="#076b62" text-anchor="middle" font-weight="700" text-decoration="none">TaskRepository</text>
+<path d="M691 59V625" fill="none" stroke="#597587" stroke-width="1.7"  stroke-dasharray="6 5"/>
+<rect x="801" y="10" width="176" height="49" rx="2" fill="#e4f4ef" stroke="#076b62" stroke-width="1.5"/>
+<text x="889" y="41" font-family="Arial, sans-serif" font-size="17" fill="#076b62" text-anchor="middle" font-weight="700" text-decoration="none">BoardRepository</text>
+<path d="M889 59V625" fill="none" stroke="#597587" stroke-width="1.7"  stroke-dasharray="6 5"/>
+<path d="M97 112H295" fill="none" stroke="#597587" stroke-width="1.7" marker-end="url(#arr)" stroke-dasharray="none"/>
+<rect x="119.6" y="86" width="152.8" height="23" rx="0" fill="white" stroke="white" stroke-width="1.5"/>
+<text x="196.0" y="103" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="middle" font-weight="400" text-decoration="none">change(id, true)</text>
+<path d="M295 169H493" fill="none" stroke="#597587" stroke-width="1.7" marker-end="url(#arr)" stroke-dasharray="none"/>
+<rect x="352.8" y="143" width="82.4" height="23" rx="0" fill="white" stroke="white" stroke-width="1.5"/>
+<text x="394.0" y="160" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="middle" font-weight="400" text-decoration="none">userId()</text>
+<path d="M493 217H295" fill="none" stroke="#597587" stroke-width="1.7" marker-end="url(#arr)" stroke-dasharray="6 5"/>
+<rect x="352.8" y="191" width="82.4" height="23" rx="0" fill="white" stroke="white" stroke-width="1.5"/>
+<text x="394.0" y="208" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="middle" font-weight="400" text-decoration="none">owner ID</text>
+<path d="M295 267H691" fill="none" stroke="#597587" stroke-width="1.7" marker-end="url(#arr)" stroke-dasharray="none"/>
+<rect x="451.8" y="241" width="82.4" height="23" rx="0" fill="white" stroke="white" stroke-width="1.5"/>
+<text x="493.0" y="258" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="middle" font-weight="400" text-decoration="none">find(id)</text>
+<path d="M691 316H295" fill="none" stroke="#597587" stroke-width="1.7" marker-end="url(#arr)" stroke-dasharray="6 5"/>
+<rect x="469.4" y="290" width="47.2" height="23" rx="0" fill="white" stroke="white" stroke-width="1.5"/>
+<text x="493.0" y="307" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="middle" font-weight="400" text-decoration="none">task</text>
+<path d="M295 365H493" fill="none" stroke="#597587" stroke-width="1.7" marker-end="url(#arr)" stroke-dasharray="none"/>
+<rect x="352.8" y="339" width="82.4" height="23" rx="0" fill="white" stroke="white" stroke-width="1.5"/>
+<text x="394.0" y="356" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="middle" font-weight="400" text-decoration="none">userId()</text>
+<path d="M295 413H889" fill="none" stroke="#597587" stroke-width="1.7" marker-end="url(#arr)" stroke-dasharray="none"/>
+<rect x="498.0" y="387" width="188.0" height="23" rx="0" fill="white" stroke="white" stroke-width="1.5"/>
+<text x="592.0" y="404" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="middle" font-weight="400" text-decoration="none">find(task.boardId())</text>
+<path d="M889 463H295" fill="none" stroke="#597587" stroke-width="1.7" marker-end="url(#arr)" stroke-dasharray="6 5"/>
+<rect x="537.6" y="437" width="108.80000000000001" height="23" rx="0" fill="white" stroke="white" stroke-width="1.5"/>
+<text x="592.0" y="454" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="middle" font-weight="400" text-decoration="none">owned board</text>
+<path d="M295 531H691" fill="none" stroke="#597587" stroke-width="1.7" marker-end="url(#arr)" stroke-dasharray="none"/>
+<rect x="377.0" y="505" width="232.00000000000003" height="23" rx="0" fill="white" stroke="white" stroke-width="1.5"/>
+<text x="493.0" y="522" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="middle" font-weight="400" text-decoration="none">update(task.change(true))</text>
+<path d="M295 597H97" fill="none" stroke="#597587" stroke-width="1.7" marker-end="url(#arr)" stroke-dasharray="6 5"/>
+<rect x="159.2" y="571" width="73.60000000000001" height="23" rx="0" fill="white" stroke="white" stroke-width="1.5"/>
+<text x="196.0" y="588" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="middle" font-weight="400" text-decoration="none">success</text>
+</svg>

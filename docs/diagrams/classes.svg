@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="990" height="805" viewBox="0 0 990 805"><defs><marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L7 4L0 8" stroke="#597587" fill="none"/></marker><marker id="tri" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M1 1L10 5L1 9Z" fill="white" stroke="#597587"/></marker></defs>
+<rect x="350" y="12" width="290" height="90" rx="1" fill="white" stroke="#597587" stroke-width="1.5"/>
+<rect x="350" y="12" width="290" height="34" rx="0" fill="#183551" stroke="#183551" stroke-width="1.5"/>
+<text x="495.0" y="35" font-family="Arial, sans-serif" font-size="17" fill="white" text-anchor="middle" font-weight="700" text-decoration="none">Menu</text>
+<text x="361" y="69" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">run() : void</text>
+<text x="361" y="93" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">action(choice : int) : void</text>
+<path d="M495 102V140H158V189" fill="none" stroke="#597587" stroke-width="1.7" marker-end="url(#arr)" stroke-dasharray="none"/>
+<path d="M495 140V189" fill="none" stroke="#597587" stroke-width="1.7" marker-end="url(#arr)" stroke-dasharray="none"/>
+<path d="M495 140H830V189" fill="none" stroke="#597587" stroke-width="1.7" marker-end="url(#arr)" stroke-dasharray="none"/>
+<rect x="10" y="189" width="295" height="186" rx="1" fill="white" stroke="#597587" stroke-width="1.5"/>
+<rect x="10" y="189" width="295" height="34" rx="0" fill="#183551" stroke="#183551" stroke-width="1.5"/>
+<text x="157.5" y="212" font-family="Arial, sans-serif" font-size="17" fill="white" text-anchor="middle" font-weight="700" text-decoration="none">Accounts</text>
+<text x="21" y="246" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">current : User [0..1]</text>
+<text x="21" y="270" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">register(input, password)</text>
+<text x="21" y="294" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">login(name, password)</text>
+<text x="21" y="318" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">logout()</text>
+<text x="21" y="342" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">signedIn() : boolean</text>
+<text x="21" y="366" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">userId() : long</text>
+<rect x="348" y="189" width="295" height="138" rx="1" fill="white" stroke="#597587" stroke-width="1.5"/>
+<rect x="348" y="189" width="295" height="34" rx="0" fill="#183551" stroke="#183551" stroke-width="1.5"/>
+<text x="495.5" y="212" font-family="Arial, sans-serif" font-size="17" fill="white" text-anchor="middle" font-weight="700" text-decoration="none">Boards</text>
+<text x="359" y="246" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">create(input) : Board</text>
+<text x="359" y="270" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">all() : List&lt;Summary&gt;</text>
+<text x="359" y="294" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">delete(id)</text>
+<text x="359" y="318" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">owned(id) : Board</text>
+<rect x="685" y="189" width="295" height="210" rx="1" fill="white" stroke="#597587" stroke-width="1.5"/>
+<rect x="685" y="189" width="295" height="34" rx="0" fill="#183551" stroke="#183551" stroke-width="1.5"/>
+<text x="832.5" y="212" font-family="Arial, sans-serif" font-size="17" fill="white" text-anchor="middle" font-weight="700" text-decoration="none">Tasks</text>
+<text x="696" y="246" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">add(boardId, title, priority, due)</text>
+<text x="696" y="270" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">list(boardId) : List&lt;Task&gt;</text>
+<text x="696" y="294" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">get(id) : Task</text>
+<text x="696" y="318" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">edit(id, title, priority, due)</text>
+<text x="696" y="342" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">change(id, done)</text>
+<text x="696" y="366" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">delete(id, confirmed)</text>
+<text x="696" y="390" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">overdue() : List&lt;Late&gt;</text>
+<path d="M348 245H305" fill="none" stroke="#597587" stroke-width="1.7" marker-end="url(#arr)" stroke-dasharray="none"/>
+<path d="M830 189V162H256V189" fill="none" stroke="#597587" stroke-width="1.7" marker-end="url(#arr)" stroke-dasharray="none"/>
+<path d="M158 375V489" fill="none" stroke="#597587" stroke-width="1.7" marker-end="url(#arr)" stroke-dasharray="none"/>
+<path d="M490 327V489" fill="none" stroke="#597587" stroke-width="1.7" marker-end="url(#arr)" stroke-dasharray="none"/>
+<path d="M560 327V409H790V489" fill="none" stroke="#597587" stroke-width="1.7" marker-end="url(#arr)" stroke-dasharray="none"/>
+<path d="M876 399V489" fill="none" stroke="#597587" stroke-width="1.7" marker-end="url(#arr)" stroke-dasharray="none"/>
+<path d="M725 399V449H602V489" fill="none" stroke="#597587" stroke-width="1.7" marker-end="url(#arr)" stroke-dasharray="none"/>
+<rect x="10" y="489" width="295" height="114" rx="1" fill="white" stroke="#597587" stroke-width="1.5"/>
+<rect x="10" y="489" width="295" height="34" rx="0" fill="#076b62" stroke="#076b62" stroke-width="1.5"/>
+<text x="157.5" y="512" font-family="Arial, sans-serif" font-size="17" fill="white" text-anchor="middle" font-weight="700" text-decoration="none">«interface» UserRepository</text>
+<text x="21" y="546" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">find(name) : Optional&lt;User&gt;</text>
+<text x="21" y="570" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">nextId() : long</text>
+<text x="21" y="594" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">add(user)</text>
+<rect x="348" y="489" width="295" height="162" rx="1" fill="white" stroke="#597587" stroke-width="1.5"/>
+<rect x="348" y="489" width="295" height="34" rx="0" fill="#076b62" stroke="#076b62" stroke-width="1.5"/>
+<text x="495.5" y="512" font-family="Arial, sans-serif" font-size="17" fill="white" text-anchor="middle" font-weight="700" text-decoration="none">«interface» BoardRepository</text>
+<text x="359" y="546" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">find(id) : Optional&lt;Board&gt;</text>
+<text x="359" y="570" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">byOwner(ownerId) : List&lt;Board&gt;</text>
+<text x="359" y="594" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">nextId() : long</text>
+<text x="359" y="618" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">add(board)</text>
+<text x="359" y="642" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">delete(id)</text>
+<rect x="685" y="489" width="295" height="186" rx="1" fill="white" stroke="#597587" stroke-width="1.5"/>
+<rect x="685" y="489" width="295" height="34" rx="0" fill="#076b62" stroke="#076b62" stroke-width="1.5"/>
+<text x="832.5" y="512" font-family="Arial, sans-serif" font-size="17" fill="white" text-anchor="middle" font-weight="700" text-decoration="none">«interface» TaskRepository</text>
+<text x="696" y="546" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">find(id) : Optional&lt;Task&gt;</text>
+<text x="696" y="570" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">byBoard(boardId) : List&lt;Task&gt;</text>
+<text x="696" y="594" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">nextId() : long</text>
+<text x="696" y="618" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">add(task)</text>
+<text x="696" y="642" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">update(task)</text>
+<text x="696" y="666" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">delete(id)</text>
+<rect x="10" y="728" width="295" height="66" rx="1" fill="white" stroke="#597587" stroke-width="1.5"/>
+<rect x="10" y="728" width="295" height="34" rx="0" fill="#183551" stroke="#183551" stroke-width="1.5"/>
+<text x="157.5" y="751" font-family="Arial, sans-serif" font-size="17" fill="white" text-anchor="middle" font-weight="700" text-decoration="none">MemoryUsers</text>
+<text x="21" y="785" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">users : Map&lt;String, User&gt;</text>
+<path d="M158 728V603" fill="none" stroke="#597587" stroke-width="1.7" marker-end="url(#tri)" stroke-dasharray="6 5"/>
+<rect x="348" y="728" width="295" height="66" rx="1" fill="white" stroke="#597587" stroke-width="1.5"/>
+<rect x="348" y="728" width="295" height="34" rx="0" fill="#183551" stroke="#183551" stroke-width="1.5"/>
+<text x="495.5" y="751" font-family="Arial, sans-serif" font-size="17" fill="white" text-anchor="middle" font-weight="700" text-decoration="none">MemoryBoards</text>
+<text x="359" y="785" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">boards : Map&lt;Long, Board&gt;</text>
+<path d="M496 728V651" fill="none" stroke="#597587" stroke-width="1.7" marker-end="url(#tri)" stroke-dasharray="6 5"/>
+<rect x="685" y="728" width="295" height="66" rx="1" fill="white" stroke="#597587" stroke-width="1.5"/>
+<rect x="685" y="728" width="295" height="34" rx="0" fill="#183551" stroke="#183551" stroke-width="1.5"/>
+<text x="832.5" y="751" font-family="Arial, sans-serif" font-size="17" fill="white" text-anchor="middle" font-weight="700" text-decoration="none">MemoryTasks</text>
+<text x="696" y="785" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">tasks : Map&lt;Long, Task&gt;</text>
+<path d="M833 728V675" fill="none" stroke="#597587" stroke-width="1.7" marker-end="url(#tri)" stroke-dasharray="6 5"/>
+</svg>

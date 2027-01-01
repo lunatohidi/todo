@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="404" viewBox="0 0 920 404"><defs><marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L7 4L0 8" stroke="#597587" fill="none"/></marker><marker id="tri" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M1 1L10 5L1 9Z" fill="white" stroke="#597587"/></marker></defs>
+<rect x="15" y="10" width="230" height="106" rx="1" fill="#f1f7fa" stroke="#597587" stroke-width="1.5"/>
+<text x="130.0" y="46" font-family="Arial, sans-serif" font-size="16" fill="#076b62" text-anchor="middle" font-weight="400" text-decoration="none">«component»</text>
+<text x="130.0" y="85" font-family="Arial, sans-serif" font-size="21" fill="#183551" text-anchor="middle" font-weight="700" text-decoration="none">cli / Menu</text>
+<rect x="340" y="10" width="235" height="106" rx="1" fill="#f1f7fa" stroke="#597587" stroke-width="1.5"/>
+<text x="457.5" y="46" font-family="Arial, sans-serif" font-size="16" fill="#076b62" text-anchor="middle" font-weight="400" text-decoration="none">«component»</text>
+<text x="457.5" y="85" font-family="Arial, sans-serif" font-size="21" fill="#183551" text-anchor="middle" font-weight="700" text-decoration="none">service</text>
+<rect x="670" y="10" width="230" height="106" rx="1" fill="#f1f7fa" stroke="#597587" stroke-width="1.5"/>
+<text x="785.0" y="46" font-family="Arial, sans-serif" font-size="16" fill="#076b62" text-anchor="middle" font-weight="400" text-decoration="none">«component»</text>
+<text x="785.0" y="85" font-family="Arial, sans-serif" font-size="21" fill="#183551" text-anchor="middle" font-weight="700" text-decoration="none">domain</text>
+<rect x="340" y="270" width="235" height="106" rx="1" fill="#f1f7fa" stroke="#597587" stroke-width="1.5"/>
+<text x="457.5" y="306" font-family="Arial, sans-serif" font-size="16" fill="#076b62" text-anchor="middle" font-weight="400" text-decoration="none">«component»</text>
+<text x="457.5" y="345" font-family="Arial, sans-serif" font-size="21" fill="#183551" text-anchor="middle" font-weight="700" text-decoration="none">repository</text>
+<rect x="670" y="270" width="230" height="106" rx="1" fill="#f1f7fa" stroke="#597587" stroke-width="1.5"/>
+<text x="785.0" y="306" font-family="Arial, sans-serif" font-size="16" fill="#076b62" text-anchor="middle" font-weight="400" text-decoration="none">«component»</text>
+<text x="785.0" y="345" font-family="Arial, sans-serif" font-size="21" fill="#183551" text-anchor="middle" font-weight="700" text-decoration="none">memory</text>
+<rect x="15" y="270" width="230" height="106" rx="1" fill="#f1f7fa" stroke="#597587" stroke-width="1.5"/>
+<text x="130.0" y="306" font-family="Arial, sans-serif" font-size="16" fill="#076b62" text-anchor="middle" font-weight="400" text-decoration="none">«component»</text>
+<text x="130.0" y="345" font-family="Arial, sans-serif" font-size="21" fill="#183551" text-anchor="middle" font-weight="700" text-decoration="none">Main</text>
+<path d="M245 65H340" fill="none" stroke="#597587" stroke-width="1.7" marker-end="url(#arr)" stroke-dasharray="6 5"/>
+<path d="M575 65H670" fill="none" stroke="#597587" stroke-width="1.7" marker-end="url(#arr)" stroke-dasharray="6 5"/>
+<path d="M458 116V270" fill="none" stroke="#597587" stroke-width="1.7" marker-end="url(#arr)" stroke-dasharray="6 5"/>
+<path d="M670 324H575" fill="none" stroke="#597587" stroke-width="1.7" marker-end="url(#tri)" stroke-dasharray="6 5"/>
+<path d="M130 270V116" fill="none" stroke="#597587" stroke-width="1.7" marker-end="url(#arr)" stroke-dasharray="6 5"/>
+<path d="M230 270V163H385V116" fill="none" stroke="#597587" stroke-width="1.7" marker-end="url(#arr)" stroke-dasharray="6 5"/>
+<path d="M100 376V395H784V376" fill="none" stroke="#597587" stroke-width="1.7" marker-end="url(#arr)" stroke-dasharray="6 5"/>
+<path d="M575 295H619V95H670" fill="none" stroke="#597587" stroke-width="1.7" marker-end="url(#arr)" stroke-dasharray="6 5"/>
+<text x="505" y="201" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="middle" font-weight="400" text-decoration="none">uses</text>
+<text x="623" y="348" font-family="Arial, sans-serif" font-size="15" fill="#243e54" text-anchor="middle" font-weight="400" text-decoration="none">realizes</text>
+</svg>
