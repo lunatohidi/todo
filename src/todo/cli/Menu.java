@@ -17,6 +17,11 @@ public class Menu {
     }
 
     private String read(String prompt) {
+        if (System.console() != null) {
+            String line = System.console().readLine("%s > ", prompt);
+            if (line == null) throw new NoSuchElementException();
+            return line;
+        }
         System.out.print(prompt + " > ");
         return input.nextLine();
     }
