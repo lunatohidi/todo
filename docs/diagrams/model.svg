@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="690" viewBox="0 0 900 690"><defs><marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L7 4L0 8" stroke="#597587" fill="none"/></marker><marker id="tri" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M1 1L10 5L1 9Z" fill="white" stroke="#597587"/></marker></defs>
+<rect x="15" y="15" width="350" height="114" rx="1" fill="white" stroke="#597587" stroke-width="1.5"/>
+<rect x="15" y="15" width="350" height="34" rx="0" fill="#183551" stroke="#183551" stroke-width="1.5"/>
+<text x="190.0" y="38" font-family="Arial, sans-serif" font-size="17" fill="white" text-anchor="middle" font-weight="700" text-decoration="none">User</text>
+<text x="26" y="72" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">id : long</text>
+<text x="26" y="96" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">name : String</text>
+<text x="26" y="120" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">password : Password</text>
+<rect x="495" y="15" width="390" height="114" rx="1" fill="white" stroke="#597587" stroke-width="1.5"/>
+<rect x="495" y="15" width="390" height="34" rx="0" fill="#076b62" stroke="#076b62" stroke-width="1.5"/>
+<text x="690.0" y="38" font-family="Arial, sans-serif" font-size="17" fill="white" text-anchor="middle" font-weight="700" text-decoration="none">«value» Password</text>
+<text x="506" y="72" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">salt, digest : String</text>
+<text x="506" y="96" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">hash(raw : String) : Password</text>
+<text x="506" y="120" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">matches(raw : String) : boolean</text>
+<path d="M365 72H495" fill="none" stroke="#597587" stroke-width="1.7"  stroke-dasharray="none"/>
+<text x="381" y="62" font-family="Arial, sans-serif" font-size="17" fill="#243e54" text-anchor="middle" font-weight="400" text-decoration="none">1</text>
+<text x="479" y="62" font-family="Arial, sans-serif" font-size="17" fill="#243e54" text-anchor="middle" font-weight="400" text-decoration="none">1</text>
+<rect x="15" y="205" width="350" height="114" rx="1" fill="white" stroke="#597587" stroke-width="1.5"/>
+<rect x="15" y="205" width="350" height="34" rx="0" fill="#183551" stroke="#183551" stroke-width="1.5"/>
+<text x="190.0" y="228" font-family="Arial, sans-serif" font-size="17" fill="white" text-anchor="middle" font-weight="700" text-decoration="none">Board</text>
+<text x="26" y="262" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">id, ownerId : long</text>
+<text x="26" y="286" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">name : String</text>
+<text x="26" y="310" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">named(id, ownerId, name) : Board</text>
+<path d="M190 129V205" fill="none" stroke="#597587" stroke-width="1.7"  stroke-dasharray="none"/>
+<text x="204" y="150" font-family="Arial, sans-serif" font-size="17" fill="#243e54" text-anchor="middle" font-weight="400" text-decoration="none">1</text>
+<text x="214" y="198" font-family="Arial, sans-serif" font-size="17" fill="#243e54" text-anchor="middle" font-weight="400" text-decoration="none">0..*</text>
+<rect x="15" y="413" width="350" height="210" rx="1" fill="white" stroke="#597587" stroke-width="1.5"/>
+<rect x="15" y="413" width="350" height="34" rx="0" fill="#183551" stroke="#183551" stroke-width="1.5"/>
+<text x="190.0" y="436" font-family="Arial, sans-serif" font-size="17" fill="white" text-anchor="middle" font-weight="700" text-decoration="none">Task</text>
+<text x="26" y="470" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">id, boardId : long</text>
+<text x="26" y="494" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">done : boolean</text>
+<text x="26" y="518" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">details : Details</text>
+<path d="M15 533h350" fill="none" stroke="#597587" stroke-width="1.7"  stroke-dasharray="none"/>
+<text x="26" y="566" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">edit(next : Details) : Task</text>
+<text x="26" y="590" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">change(target : boolean) : Task</text>
+<text x="26" y="614" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">overdue(today : LocalDate) : boolean</text>
+<path d="M190 319V413" fill="none" stroke="#597587" stroke-width="1.7"  stroke-dasharray="none"/>
+<text x="204" y="341" font-family="Arial, sans-serif" font-size="17" fill="#243e54" text-anchor="middle" font-weight="400" text-decoration="none">1</text>
+<text x="214" y="403" font-family="Arial, sans-serif" font-size="17" fill="#243e54" text-anchor="middle" font-weight="400" text-decoration="none">0..*</text>
+<rect x="495" y="413" width="390" height="162" rx="1" fill="white" stroke="#597587" stroke-width="1.5"/>
+<rect x="495" y="413" width="390" height="34" rx="0" fill="#076b62" stroke="#076b62" stroke-width="1.5"/>
+<text x="690.0" y="436" font-family="Arial, sans-serif" font-size="17" fill="white" text-anchor="middle" font-weight="700" text-decoration="none">«value» Details</text>
+<text x="506" y="470" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">title : String</text>
+<text x="506" y="494" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">priority : Priority</text>
+<text x="506" y="518" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">due : LocalDate [0..1]</text>
+<path d="M495 533h390" fill="none" stroke="#597587" stroke-width="1.7"  stroke-dasharray="none"/>
+<text x="506" y="566" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">parse(title, priority, due, today) : Details</text>
+<path d="M365 475H495" fill="none" stroke="#597587" stroke-width="1.7"  stroke-dasharray="none"/>
+<text x="381" y="465" font-family="Arial, sans-serif" font-size="17" fill="#243e54" text-anchor="middle" font-weight="400" text-decoration="none">1</text>
+<text x="479" y="465" font-family="Arial, sans-serif" font-size="17" fill="#243e54" text-anchor="middle" font-weight="400" text-decoration="none">1</text>
+<rect x="495" y="205" width="390" height="114" rx="1" fill="white" stroke="#597587" stroke-width="1.5"/>
+<rect x="495" y="205" width="390" height="34" rx="0" fill="#076b62" stroke="#076b62" stroke-width="1.5"/>
+<text x="690.0" y="228" font-family="Arial, sans-serif" font-size="17" fill="white" text-anchor="middle" font-weight="700" text-decoration="none">«enum» Priority</text>
+<text x="506" y="262" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">LOW</text>
+<text x="506" y="286" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">MEDIUM</text>
+<text x="506" y="310" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">HIGH</text>
+<path d="M690 413V319" fill="none" stroke="#597587" stroke-width="1.7" marker-end="url(#arr)" stroke-dasharray="none"/>
+<text x="705" y="343" font-family="Arial, sans-serif" font-size="17" fill="#243e54" text-anchor="middle" font-weight="400" text-decoration="none">1</text>
+</svg>
