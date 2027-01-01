@@ -91,7 +91,7 @@ public class Menu {
             }
             case 7 -> {
                 Task task = tasks.add(id("فهرست"), read("عنوان"), read("اولویت (کم، متوسط، زیاد)"),
-                        read("مهلت میلادی YYYY-MM-DD یا خالی"));
+                        read("مهلت میلادی با ارقام لاتین، مثل 2032-01-15 یا خالی"));
                 System.out.println("شناسه کار " + task.id());
             }
             case 8 -> {
@@ -102,10 +102,10 @@ public class Menu {
             case 9 -> {
                 long taskId = id("کار");
                 show(tasks.get(taskId));
-                System.out.println("برای حفظ هر مقدار فقط Enter بزنید");
+                System.out.println("برای حفظ مقدار قبلی، ورودی را خالی بگذارید");
                 String title = read("عنوان");
                 String priority = read("اولویت");
-                String due = read("مهلت YYYY-MM-DD یا - برای حذف");
+                String due = read("مهلت میلادی، مثل 2032-01-15 یا علامت منفی برای حذف");
                 tasks.edit(taskId, title.isEmpty() ? null : title, priority.isEmpty() ? null : priority,
                         due.isEmpty() ? null : due.equals("-") ? "" : due);
                 System.out.println("ویرایش شد");
