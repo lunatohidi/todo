@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="348" viewBox="0 0 900 348"><defs><marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L7 4L0 8" stroke="#597587" fill="none"/></marker><marker id="tri" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M1 1L10 5L1 9Z" fill="white" stroke="#597587"/></marker></defs>
+<rect x="12" y="10" width="244" height="90" rx="1" fill="white" stroke="#597587" stroke-width="1.5"/>
+<rect x="12" y="10" width="244" height="34" rx="0" fill="#183551" stroke="#183551" stroke-width="1.5"/>
+<text x="134.0" y="33" font-family="Arial, sans-serif" font-size="17" fill="white" text-anchor="middle" font-weight="700" text-decoration="underline">u : User</text>
+<text x="23" y="67" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">id = 1</text>
+<text x="23" y="91" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">name = &quot;s&quot;</text>
+<rect x="330" y="10" width="245" height="90" rx="1" fill="white" stroke="#597587" stroke-width="1.5"/>
+<rect x="330" y="10" width="245" height="34" rx="0" fill="#183551" stroke="#183551" stroke-width="1.5"/>
+<text x="452.5" y="33" font-family="Arial, sans-serif" font-size="17" fill="white" text-anchor="middle" font-weight="700" text-decoration="underline">a : Board</text>
+<text x="341" y="67" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">id = 1, ownerId = 1</text>
+<text x="341" y="91" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">name = &quot;A&quot;</text>
+<path d="M256 54H330" fill="none" stroke="#597587" stroke-width="1.7"  stroke-dasharray="none"/>
+<rect x="12" y="190" width="396" height="114" rx="1" fill="white" stroke="#597587" stroke-width="1.5"/>
+<rect x="12" y="190" width="396" height="34" rx="0" fill="#076b62" stroke="#076b62" stroke-width="1.5"/>
+<text x="210.0" y="213" font-family="Arial, sans-serif" font-size="17" fill="white" text-anchor="middle" font-weight="700" text-decoration="underline">first : Task</text>
+<text x="23" y="247" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">id = 1, boardId = 1</text>
+<text x="23" y="271" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">title = &quot;study&quot;, priority = LOW</text>
+<text x="23" y="295" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">due = 2028-02-26, done = false</text>
+<rect x="492" y="190" width="396" height="114" rx="1" fill="white" stroke="#597587" stroke-width="1.5"/>
+<rect x="492" y="190" width="396" height="34" rx="0" fill="#076b62" stroke="#076b62" stroke-width="1.5"/>
+<text x="690.0" y="213" font-family="Arial, sans-serif" font-size="17" fill="white" text-anchor="middle" font-weight="700" text-decoration="underline">third : Task</text>
+<text x="503" y="247" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">id = 3, boardId = 1</text>
+<text x="503" y="271" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">title = &quot;study&quot;, priority = MEDIUM</text>
+<text x="503" y="295" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">due = null, done = false</text>
+<path d="M450 100V144H210V190" fill="none" stroke="#597587" stroke-width="1.7"  stroke-dasharray="none"/>
+<path d="M450 144H690V190" fill="none" stroke="#597587" stroke-width="1.7"  stroke-dasharray="none"/>
+<rect x="648" y="10" width="240" height="90" rx="1" fill="white" stroke="#597587" stroke-width="1.5"/>
+<rect x="648" y="10" width="240" height="34" rx="0" fill="#183551" stroke="#183551" stroke-width="1.5"/>
+<text x="768.0" y="33" font-family="Arial, sans-serif" font-size="17" fill="white" text-anchor="middle" font-weight="700" text-decoration="underline">row : Boards.Summary</text>
+<text x="659" y="67" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">board = a</text>
+<text x="659" y="91" font-family="Arial, sans-serif" font-size="16" fill="#243e54" text-anchor="start" font-weight="400" text-decoration="none">remaining = 2</text>
+<path d="M648 54H575" fill="none" stroke="#597587" stroke-width="1.7"  stroke-dasharray="none"/>
+</svg>
