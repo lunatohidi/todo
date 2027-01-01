@@ -3,44 +3,46 @@ package todo.service;
 import java.time.*;
 import java.util.*;
 import todo.domain.*;
+import todo.repository.*;
 
 public class Tasks {
     private final Accounts accounts;
-    private final Boards boards;
+    private final BoardRepository boards;
     private final Clock clock;
-    private final Map<Long, Task> tasks;
-    private long nextId = 1;
+    private final TaskRepository tasks;
 
-    public Tasks(Accounts accounts, Boards boards, Clock clock) {
+    public Tasks(Accounts accounts, BoardRepository boards, TaskRepository tasks, Clock clock) {
         this.accounts = accounts;
         this.boards = boards;
         this.clock = clock;
-        this.tasks = boards.tasks;
+        this.tasks = tasks;
     }
 
     public record Late(String boardName, Task task) {}
 
+    private void checkOwner(long boardId) {
+        long owner = accounts.userId();
+        Board board = boards.find(boardId).orElseThrow(Rule::missing);
+        if (board.ownerId() != owner) throw Rule.missing();
+    }
+
     public Task add(long boardId, String title, String priority, String due) {
-        boards.owned(boardId);
+        checkOwner(boardId);
         Details details = Details.parse(title, priority, due, LocalDate.now(clock));
-        Task task = new Task(nextId++, boardId, details, false);
-        tasks.put(task.id(), task);
+        Task task = new Task(tasks.nextId(), boardId, details, false);
+        tasks.add(task);
         return task;
     }
 
     public List<Task> list(long boardId) {
-        boards.owned(boardId);
-        List<Task> result = new ArrayList<>();
-        for (Task task : tasks.values())
-            if (task.boardId() == boardId) result.add(task);
-        return result;
+        checkOwner(boardId);
+        return tasks.byBoard(boardId);
     }
 
     public Task get(long id) {
         accounts.userId();
-        Task task = tasks.get(id);
-        if (task == null) throw Rule.missing();
-        boards.owned(task.boardId());
+        Task task = tasks.find(id).orElseThrow(Rule::missing);
+        checkOwner(task.boardId());
         return task;
     }
 
@@ -50,26 +52,25 @@ public class Tasks {
         Details next = Details.parse(title == null ? old.title() : title,
                 priority == null ? old.priority().toString() : priority, due, LocalDate.now(clock));
         if (due == null) next = new Details(next.title(), next.priority(), old.due());
-        tasks.put(id, task.edit(next));
+        tasks.update(task.edit(next));
     }
 
     public void change(long id, boolean done) {
         Task task = get(id);
-        tasks.put(id, task.change(done));
+        tasks.update(task.change(done));
     }
 
     public void delete(long id, boolean confirmed) {
         get(id);
-        if (confirmed) tasks.remove(id);
+        if (confirmed) tasks.delete(id);
     }
 
     public List<Late> overdue() {
-        accounts.userId();
+        long owner = accounts.userId();
         LocalDate today = LocalDate.now(clock);
         List<Late> result = new ArrayList<>();
-        for (Boards.Summary row : boards.all()) {
-            Board board = row.board();
-            for (Task task : list(board.id()))
+        for (Board board : boards.byOwner(owner)) {
+            for (Task task : tasks.byBoard(board.id()))
                 if (task.overdue(today)) result.add(new Late(board.name(), task));
         }
         result.sort(Comparator.comparing((Late row) -> row.task().details().due())

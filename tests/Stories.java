@@ -2,6 +2,7 @@ import java.time.*;
 import java.util.*;
 import todo.domain.*;
 import todo.service.*;
+import todo.memory.*;
 
 public class Stories {
     static int checks;
@@ -25,9 +26,11 @@ public class Stories {
     }
 
     public static void main(String[] args) {
-        Accounts a = new Accounts();
-        Boards b = new Boards(a);
-        Tasks t = new Tasks(a, b, day(24));
+        Accounts a = new Accounts(new MemoryUsers());
+        MemoryBoards boardStore = new MemoryBoards();
+        MemoryTasks taskStore = new MemoryTasks();
+        Boards b = new Boards(a, boardStore, taskStore);
+        Tasks t = new Tasks(a, boardStore, taskStore, day(24));
         String pass = "aBcd1234";
         reject(() -> a.register("  ", pass), "نام کاربری");
         reject(() -> a.register("s", "1234567"), "۸");
@@ -118,7 +121,7 @@ public class Stories {
         Task done = t.add(one, "done", "کم", "2028-02-24");
         t.change(done.id(), true);
         check(t.overdue().isEmpty());
-        Tasks later = new Tasks(a, b, day(28));
+        Tasks later = new Tasks(a, boardStore, taskStore, day(28));
         var expected = List.of(new Tasks.Late("B", second), new Tasks.Late("A", first), new Tasks.Late("B", tied));
         check(later.overdue().equals(expected));
         a.logout();

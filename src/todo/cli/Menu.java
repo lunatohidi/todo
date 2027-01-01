@@ -3,6 +3,7 @@ package todo.cli;
 import java.util.*;
 import todo.domain.*;
 import todo.service.*;
+import todo.repository.DataError;
 
 public class Menu {
     private final Accounts accounts;
@@ -52,6 +53,8 @@ public class Menu {
                 else guest(choice);
             } catch (NumberFormatException e) {
                 System.out.println("عدد معتبر وارد کنید");
+            } catch (DataError e) {
+                System.out.println("خطا در دسترسی به داده‌ها");
             } catch (Rule e) {
                 System.out.println(e.getMessage());
             } catch (NoSuchElementException e) {
