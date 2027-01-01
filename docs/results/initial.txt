@@ -1,0 +1,13 @@
+01 register OK
+02 login OK
+03 logout OK
+04 create board OK
+05 list boards OK
+06 delete board OK
+07 add task OK
+08 list tasks OK
+09 edit task OK
+10 change status OK
+11 delete task OK
+12 overdue and ownership OK
+68 checks passed
